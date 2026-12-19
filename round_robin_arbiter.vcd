@@ -1,0 +1,283 @@
+$date
+	Fri Dec 18 10:44:46 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_round_robin_arbiter $end
+$var wire 4 ! grant [3:0] $end
+$var parameter 32 " N $end
+$var reg 1 # clk $end
+$var reg 4 $ req [3:0] $end
+$var reg 1 % rst $end
+$var integer 32 & expected [31:0] $end
+$var integer 32 ' k [31:0] $end
+$scope module dut $end
+$var wire 1 # clk $end
+$var wire 4 ( req [3:0] $end
+$var wire 1 % rst $end
+$var parameter 32 ) N $end
+$var parameter 32 * PTR_WIDTH $end
+$var reg 4 + grant [3:0] $end
+$var reg 2 , priority_ptr [1:0] $end
+$var integer 32 - index [31:0] $end
+$var integer 32 . offset [31:0] $end
+$scope begin $ivl_for_loop0 $end
+$var integer 32 / i [31:0] $end
+$upscope $end
+$upscope $end
+$scope task check_grant_is_requested $end
+$upscope $end
+$scope task check_onehot_or_zero $end
+$var reg 4 0 value [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b10 *
+b100 )
+b100 "
+$end
+#0
+$dumpvars
+bx 0
+bx /
+b100 .
+bx -
+bx ,
+b0 +
+b0 (
+bx '
+bx &
+1%
+b0 $
+0#
+b0 !
+$end
+#5000
+b11 -
+b100 .
+b0 ,
+1#
+#6000
+0%
+#7000
+b100 !
+b100 +
+b11 -
+b100 .
+b100 $
+b100 (
+#10000
+0#
+#15000
+b10 -
+b100 .
+b100 !
+b100 +
+b11 ,
+b100 /
+1#
+#16000
+1%
+#20000
+0#
+#25000
+b11 -
+b100 .
+b100 !
+b100 +
+b0 ,
+1#
+#26000
+b11 -
+b100 .
+b1 !
+b1 +
+b0 '
+b1111 $
+b1111 (
+0%
+#27000
+b1 0
+b1 &
+#30000
+0#
+#35000
+b0 -
+b100 .
+b10 !
+b10 +
+b1 ,
+b100 /
+1#
+#36000
+b1 '
+#37000
+b10 0
+b10 &
+#40000
+0#
+#45000
+b1 -
+b100 .
+b100 !
+b100 +
+b10 ,
+b100 /
+1#
+#46000
+b10 '
+#47000
+b100 0
+b100 &
+#50000
+0#
+#55000
+b10 -
+b100 .
+b1000 !
+b1000 +
+b11 ,
+b100 /
+1#
+#56000
+b11 '
+#57000
+b1000 0
+b1000 &
+#60000
+0#
+#65000
+b11 -
+b100 .
+b1 !
+b1 +
+b0 ,
+1#
+#66000
+b100 '
+#67000
+b1 0
+b1 &
+#70000
+0#
+#75000
+b0 -
+b100 .
+b10 !
+b10 +
+b1 ,
+b100 /
+1#
+#76000
+b101 '
+#77000
+b10 0
+b10 &
+#80000
+0#
+#85000
+b1 -
+b100 .
+b100 !
+b100 +
+b10 ,
+b100 /
+1#
+#86000
+b110 '
+#87000
+b100 0
+b100 &
+#90000
+0#
+#95000
+b10 -
+b100 .
+b1000 !
+b1000 +
+b11 ,
+b100 /
+1#
+#96000
+b111 '
+#97000
+b1000 0
+b1000 &
+#100000
+0#
+#105000
+b11 -
+b100 .
+b1 !
+b1 +
+b0 ,
+1#
+#106000
+b11 -
+b100 .
+b10 !
+b10 +
+b1010 $
+b1010 (
+b1000 '
+#107000
+b0 '
+b10 0
+#110000
+0#
+#115000
+b1 -
+b100 .
+b1000 !
+b1000 +
+b10 ,
+b100 /
+1#
+#116000
+b1 '
+#117000
+b1000 0
+#120000
+0#
+#125000
+b11 -
+b100 .
+b10 !
+b10 +
+b0 ,
+1#
+#126000
+b10 '
+#127000
+b10 0
+#130000
+0#
+#135000
+b1 -
+b100 .
+b1000 !
+b1000 +
+b10 ,
+b100 /
+1#
+#136000
+b11 '
+#137000
+b1000 0
+#140000
+0#
+#145000
+b11 -
+b100 .
+b10 !
+b10 +
+b0 ,
+1#
+#146000
+b100 '
